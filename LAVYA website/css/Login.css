@@ -1,0 +1,507 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Scroll Reveal Base */
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
+}
+
+/* When visible */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+} 
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f8f3ef, #f4e7da);
+}
+
+/* ===== LOGIN WRAPPER ===== */
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 140px 40px 80px; /* top padding for fixed navbar */
+    gap: 80px;
+}
+
+/* ===== LEFT SIDE BRAND MESSAGE ===== */
+.login-left {
+    max-width: 450px;
+}
+
+.login-left h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #2c1e1e;
+    margin-bottom: 20px;
+}
+
+.login-left p {
+    font-size: 18px;
+    color: #5a4b4b;
+    line-height: 1.6;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-card {
+    width: 420px;
+    background: #ffffff;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+}
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: 600;
+    color: #2c1e1e;
+}
+
+/* ===== INPUT FIELDS ===== */
+.input-group {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+    background-color: #fff;
+}
+
+.input-group input:focus {
+    border-color: #c8a96a;
+    box-shadow: 0 0 0 3px rgba(200, 169, 106, 0.1);
+}
+
+/* Floating Label */
+.input-group label {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    color: #777;
+    font-size: 14px;
+    transition: 0.3s ease;
+    pointer-events: none;
+    background: #fff;
+    padding: 0 5px;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+    top: -8px;
+    font-size: 12px;
+    color: #c8a96a;
+}
+
+/* ===== OPTIONS SECTION ===== */
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.login-options label {
+    color: #444;
+}
+
+.login-options a {
+    color: #a07c3a;
+    text-decoration: none;
+}
+
+.login-options a:hover {
+    text-decoration: underline;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: linear-gradient(to right, #c8a96a, #b68a3c);
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== REGISTER LINK ===== */
+.register-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+.register-text a {
+    color: #a07c3a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: black;
+    color: white;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.footer-container h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-container p,
+.footer-container ul,
+.footer-container li {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-container a {
+    color: #fff7c2;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    text-decoration: underline;
+}
+
+.footer-container ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer-newsletter form {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-newsletter input {
+    padding: 10px;
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.footer-newsletter button {
+    background-color: #f1c40f;
+    color: #1e1e1e;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.footer-newsletter button:hover {
+    background-color: #e1b30d;
+}
+
+.footer-payment img {
+    max-height: 30px;
+    margin-right: 10px;
+}
+
+.copy {
+    margin-top: 30px;
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .login-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .login-left {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-newsletter form {
+        flex-direction: column;
+    }
+
+    .footer-newsletter input,
+    .footer-newsletter button {
+        width: 100%;
+    }
+}
+/* ==== Global Responsive Overrides ==== */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+.nav-container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.nav-right {
+  gap: 0.5rem;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-input {
+  min-width: 180px;
+}
+
+.homepage,
+.login-wrapper,
+.orders-wrapper,
+.about-wrapper,
+.core-values,
+.team-section,
+.admin-dashboard,
+.sec,
+.view {
+  width: 100%;
+  max-width: 100%;
+}
+
+.products {
+  justify-content: center;
+}
+
+.products .card {
+  width: min(100%, 280px);
+}
+
+@media (max-width: 991.98px) {
+  #logo1 {
+    width: 62px;
+    height: 62px;
+  }
+
+  .navbar-brand span,
+  .brand-text {
+    font-size: 1.6rem;
+  }
+
+  .navbar-collapse {
+    background: #fff;
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-center,
+  .nav-right {
+    width: 100%;
+  }
+
+  .nav-right {
+    margin-top: 0.5rem;
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  .search-form {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .search-input {
+    flex: 1 1 180px;
+    min-width: 0;
+  }
+
+  .search-btn,
+  .loginBtn,
+  .login-btn,
+  .AddtoCartbtn,
+  .checkout-button,
+  .add-product-btn,
+  button[type="submit"] {
+    width: 100%;
+  }
+
+  .homecontent {
+    padding: 140px 1rem 3rem;
+    text-align: center;
+  }
+
+  .hometext1 {
+    font-size: clamp(1.8rem, 6vw, 2.4rem);
+  }
+
+  .hometext2 {
+    font-size: clamp(1rem, 3.8vw, 1.15rem);
+  }
+
+  .product-marquee {
+    margin-top: 78px;
+  }
+
+  .sec {
+    padding: 2rem 1rem;
+  }
+
+  .table-responsive,
+  .orders-table,
+  table {
+    width: 100%;
+    overflow-x: auto;
+    display: block;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body {
+    font-size: 15px;
+  }
+
+  .navbar-brand span,
+  .brand-text {
+    font-size: 1.35rem;
+  }
+
+  #logo1 {
+    width: 54px;
+    height: 54px;
+  }
+
+  .homepage {
+    min-height: auto;
+  }
+
+  .login-wrapper {
+    padding: 120px 1rem 2.5rem;
+    gap: 1.25rem;
+  }
+
+  .login-card {
+    width: 100%;
+    padding: 1.5rem 1rem;
+    border-radius: 14px;
+  }
+
+  .login-left h1,
+  .about-hero h1,
+  .orders-header h2,
+  .admin-dashboard h1 {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+
+  .about-hero {
+    padding: 140px 16px 100px;
+  }
+
+  .blog-img img,
+  .products .card img {
+    height: 220px;
+  }
+
+  .order-top {
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .order-items li {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .footer {
+    padding: 2rem 1rem;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .container,
+  .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .homecontent {
+    padding-top: 120px;
+  }
+
+  .products {
+    gap: 14px;
+  }
+
+  .products .card {
+    width: 100%;
+  }
+
+  .orders-wrapper {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .order-card,
+  .empty-orders,
+  .add-product-form,
+  .orders-table,
+  .value-card,
+  .team-card,
+  .blog-content {
+    padding: 1rem;
+  }
+}

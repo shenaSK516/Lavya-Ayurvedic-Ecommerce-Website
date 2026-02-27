@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAVYA Ayurvedic Skincare and Beauty products</title>
+    <link rel="icon" href="images/logoLAVYA.jpg">
+    <link rel="stylesheet" type="text/css" href="css/Blog.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<script>
+function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach((element) => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+        const revealPoint = 100;
+
+        if (elementTop < windowHeight - revealPoint) {
+            element.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+window.addEventListener("load", revealOnScroll);
+</script>
+
+<body >
+   <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm">
+  <div class="container-fluid nav-container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="index.php">
+        <img id="logo1" src="images/logoLAVYA.jpg" alt="logo">
+        <span class="brand-text">LAVYA</span>
+    </a>
+
+    <!-- Toggle (mobile) -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- All navbar items -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+        <!-- Menu links -->
+        <ul class="navbar-nav nav-center">
+            <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Skinwellness.php">Skinwellness</a></li>
+            <li class="nav-item"><a class="nav-link" href="Hairwellness.php">Hairwellness</a></li>
+            <li class="nav-item"><a class="nav-link" href="Fragrances.php">Fragrances</a></li>
+            <li class="nav-item"><a class="nav-link" href="About.html">AboutUs</a></li>
+            <li class="nav-item"><a class="nav-link" href="Blog.html"><strong>Blog</Strong></a></li>
+        </ul>
+
+        <!-- Right side items -->
+        <div class="nav-right d-flex align-items-center">
+
+            <!-- Search -->
+            <form class="form-inline search-form">
+                <input class="form-control search-input" type="search" placeholder="Search products...">
+                <button class="btn btn-outline-dark search-btn">Search</button>
+            </form>
+
+            <!-- My Account icon -->
+            <a href="login.php" class="nav-link account-link">
+                <i class="fa-solid fa-user"></i>
+                My Account
+            </a>
+
+            <!-- Logout -->
+            <a href="logout.php" class="nav-link">Logout</a>
+
+        </div>
+
+    </div>
+  </div>
+</nav>
+
+     <div class="homepage reveal">
+  <div class="Blodtopic">
+    <h1 class="text-centerHead mb-4 ">Special Offers</h1>
+    <p class="text-center text-muted">Discover Ayurvedic beauty tips,wellness insights, and the latest in luxury skincare.</p>
+    
+    <!-- Blog Posts -->
+    <div class="row ">
+    <div class="col-md-4 col-sm-6 mb-4 reveal">
+      <div class="blog-card ">
+        <div class="blog-img">
+        <img src="images/glowingskin.jpg" alt="Ayurvedic skincare tips">
+        <div class="blog-overlay">
+        <span class="blog-category">Skincare</span>
+      </div>
+    </div>
+      <div class="blog-content">
+      <h5>5 Ayurvedic Tips for Glowing Skin</h5>
+      <p>
+        Discover timeless Ayurvedic remedies to rejuvenate your skin naturally using turmeric, sandalwood, and rose water.
+      </p>
+      <a href="#" class="blog-btn">Read Article</a>
+      </div>
+     </div>
+   </div>
+
+  <div class="col-md-4 col-sm-6 mb-4 reveal">
+      <div class="blog-card">
+        <div class="blog-img">
+        <img src="images/Hair Growth.jpg" alt="Ayurvedic skincare tips">
+        <div class="blog-overlay">
+        <span class="blog-category">Haircare</span>
+      </div>
+    </div>
+      <div class="blog-content">
+       <h5 class="card-title">Top 5 Herbs for Healthy Hair Growth</h5>
+            <p class="card-text">Explore the benefits of Ayurvedic herbs such as bhringraj, amla, and neem for stronger, healthier, and shinier hair.
+            </p>
+      <a href="#" class="blog-btn">Read Article</a>
+      </div>
+     </div>
+   </div> 
+
+   <div class="col-md-4 col-sm-6 mb-4 reveal">
+      <div class="blog-card">
+        <div class="blog-img">
+        <img src="images/perfumes.jpg" alt="Ayurvedic skincare tips">
+        <div class="blog-overlay">
+        <span class="blog-category">Fragrances</span>
+      </div>
+    </div>
+      <div class="blog-content">
+       <h5 class="card-title">Fragrances That Uplift Your Mood</h5>
+            <p class="card-text"> Learn how Ayurvedic-inspired fragrances like lavender, jasmine, and sandalwood can help relax your mind and elevate your daily routine.</p>
+      <a href="#" class="blog-btn">Read Article</a>
+      </div>
+     </div>
+   </div> 
+      
+          
+    </div>
+
+  
+
+   <!-- Slideshow -->
+    <section onload="showSlides()">
+   <div class="slideshow reveal">
+       <div class="MySlides ">
+           <img src="images/3girls1.jpg" width="100%" height="800px">
+       </div>
+       <div class="MySlides">
+           <img src="images/pink girl.jpg" width="100%"height="800px">
+       </div>
+       <div class="MySlides">
+        <img src="images/redflower.jfif" width="100%"height="800px">
+    </div>
+    <div class="MySlides">
+      <img src="images/d4c18649b2a32ee91a563c6ae39114fb.jpeg" width="100%" height="800px">
+  </div>
+   </div>
+
+</section>
+<script>
+  let slideIndex = 0;
+  showSlides();
+  function showSlides(){
+      let i;
+      let slides = document.getElementsByClassName("MySlides");
+      for (i=0;i<slides.length;i++){
+          slides[i].style.display = "none";  }
+       slideIndex++;
+       if(slideIndex > slides.length)   {
+          slideIndex  = 1;
+       }
+       slides[slideIndex -1].style.display="block";
+       setTimeout(showSlides,2000);
+      }
+</script>
+<footer class="footer">
+  <div class="footer-container">
+      <!-- About Us Section -->
+      <div class="footer-about">
+        <h3>About Us</h3>
+        <p>Lavya brings you the finest luxury Ayurvedic skincare crafted with the wisdom of nature and the art of indulgence. Experience timeless beauty through our handcrafted products.</p>
+      </div>
+  
+      <!-- Quick Links -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.php">Home</a></li>
+          <li><a href="Skinwellness.php">Skinwellness</a></li>
+          <li><a href="Hairwellness.php">Hairwellness</a></li>
+          <li><a href="Fragrances.php">Fragrences</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+  
+      <!-- Connect with Us -->
+      <div class="footer-connect">
+        <h3>Connect with Us</h3>
+        <ul class="social-media">
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+  
+      <!-- Contact Information -->
+      <div class="footer-contact">
+        <h3>Contact Information</h3>
+        <p>Email: support@lavya.com</p>
+        <p>Phone: +94-77-123-4567</p>
+        <p>Address: Lavya Skincare Pvt. Ltd., Colombo, Sri Lanka</p>
+      </div>
+  
+      <!-- Subscribe -->
+      <div class="footer-newsletter">
+        <h3>Newsletter</h3>
+        <p>Stay updated with the latest offers and skincare tips. Subscribe to our newsletter!</p>
+        <form>
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+  
+      <!-- Payment Methods -->
+      <div class="footer-payment">
+        <h3>We Accept</h3>
+        <img src="images/76a9e475-4850-476d-9e45-a93dc29286e8.jpg" alt="Visa">
+        <img src="images/mastercard-logo.png" alt="MasterCard">
+        <img src="images/c2270085-ed6c-475b-8544-38080e821d76.jpg" alt="PayPal">
+      </div>
+    </div>
+  <div class="copy">
+  <p>&copy; 2024 Lavya. Redefining Ayurvedic Luxury.</p></div>
+</footer>
+
+</body>
+</html>
